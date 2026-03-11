@@ -1,0 +1,7 @@
+project_id = "oedaqxhavwaqnsymjwuf"
+
+[functions.pharmacy-chat]
+verify_jwt = false
+
+[functions.voice-assistant]
+verify_jwt = false
